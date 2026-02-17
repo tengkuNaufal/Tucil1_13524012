@@ -1,0 +1,4 @@
+AABB
+ABBC 
+DCCC
+DDDD
